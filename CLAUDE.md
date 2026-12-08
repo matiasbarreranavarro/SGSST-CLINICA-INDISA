@@ -38,15 +38,16 @@ Playwright). Verificar también el ancho de celular (~390 px).
 |---|---|
 | `NIVELES` | Pirámide documental de 4 niveles. Cada doc: `c` código, `t` título, `e` estado (`Completado`/`Pendiente`), `r` resumen, `b` base normativa |
 | `INDICADORES` | KPIs Memoria Anual 2025 vs meta (`mejorEsMenor`) |
+| `DIAGNOSTICO` | Resultados del diagnóstico del Informe Final: MIPER (RG-SST-01), matriz legal (RG-SST-08) y siniestralidad estimada |
 | `INDICADORES_TENDENCIA` | Comparativo 2024 → 2025 (TRIR, DART) |
-| `FASES` | Hoja de ruta de implementación, con pasos y responsables |
-| `CAPITULOS`, `CLAUSULAS` | Matriz ISO 45001 (cláusula → documentos; `brecha` si no hay) |
-| `DS44_TITULOS`, `DS44_ARTICULOS` | Matriz D.S. N°44 (artículo → documentos, equivalencia ISO, `brecha`) |
+| `FASES_BASE` → `FASES` | Hoja de ruta con pasos y responsables. `pct` y `estado` de cada fase se **calculan** desde sus pasos |
+| `CAPITULOS`, `CLAUSULAS` | Matriz ISO 45001 (cláusula → documentos; `brecha` si no hay; `nota` si la cobertura es parcial) |
+| `DS44_TITULOS`, `DS44_ARTICULOS` | Matriz D.S. N°44 (artículo → documentos, equivalencia ISO, `brecha`, `nota`; `noAplica` excluye el bloque del índice) |
 | `HITOS` | Hitos del proyecto |
 | `TAG_RULES`, `CODE_REGEX` | Etiquetado por marco legal y detección de códigos para enlazar documentos |
 
-Los totales y porcentajes (`TOTAL_DOCS`, `TOTAL_DONE`, índices de cumplimiento) se **calculan** a
-partir de estos datos; no escribir porcentajes a mano. Si se agrega un código de documento con un
+Los totales y porcentajes (`TOTAL_DOCS`, `TOTAL_DONE`, índices de cobertura, avance de fases) se
+**calculan** a partir de estos datos; no escribir porcentajes a mano. Si se agrega un código de documento con un
 prefijo nuevo, actualizar `CODE_REGEX` para que se enlace.
 
 ## Convenciones
@@ -60,14 +61,20 @@ prefijo nuevo, actualizar `CODE_REGEX` para que se enlace.
 
 ## Contexto del proyecto (decisiones ya tomadas)
 
-- Alcance del SGSST: sede **Providencia**. El Plan de Emergencia de la sede Maipú fue descartado.
+- **Coherencia con el Informe Final del Proyecto APT** (diciembre 2026): el dashboard debe decir lo
+  mismo que el informe y sus anexos. Ante una diferencia, manda el informe.
+- Alcance del SGSST: matriz y filiales operativas, sedes **Providencia y Maipú**, y contratistas.
+  PT-075 cubre Providencia; el plan de emergencia de Maipú está en verificación (D.S. N°44 Art. 19,
+  acción a 60 días en RG-SST-10).
 - Contenido documental: 81/81 documentos completados según la Lista Maestra (RG-SST-07).
-- Brecha abierta: Matriz de Roles y Responsabilidades SST (cláusula 5.3 ISO / Art. 50-55 D.S. N°44),
-  a la espera del organigrama institucional.
-- Pendientes de contenido: incorporar Ley Karin y perspectiva de género en PO-SST-01; actualizar
-  OB-SST-01 con la línea base real 2025 (accidentabilidad 1,4 %, TRIR 2,78).
-- Decisión pendiente: el índice D.S. N°44 cuenta el Título 4 ("No aplica", Art. 64-66) como brecha
-  (91 %). Excluir lo no aplicable lo dejaría en 95 %. Confirmar con el usuario antes de cambiarlo.
+- Cláusula 5.3 ISO / Art. 50-55 D.S. N°44: cobertura **parcial** (MN-SST-01 y DO-SST-04). Falta la
+  matriz consolidada de roles, a la espera del organigrama institucional.
+- PO-SST-01 (política institucional, enero 2026) y OB-SST-01 se mantienen sin cambios; la línea base
+  2025 queda documentada en CT-SST-01.
+- El índice D.S. N°44 excluye el Título 4 (Art. 64-66, no aplica a la clínica).
+- Los índices miden **cobertura documental**, no cumplimiento verificado. El cumplimiento legal está
+  en RG-SST-08: 2 de 16 normas cumplen, 3 con brecha, 11 sin evidencia; 5 de 8 exigencias clave del
+  D.S. N°44 con brecha.
 
 ## Flujo de trabajo en Git
 
