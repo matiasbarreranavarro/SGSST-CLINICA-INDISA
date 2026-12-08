@@ -29,10 +29,10 @@ const NIVELES = [
         r: "Documento marco que describe el SGSST completo según las cláusulas 4 a 10 de ISO 45001, referenciando los 16 procedimientos y la arquitectura documental de 4 niveles.",
         b: "ISO 45001:2018 (Cap. 4) / D.S. N°44 Art. 22" },
       { c: "PO-SST-01", t: "Política de Seguridad y Salud en el Trabajo", e: "Completado",
-        r: "Declaración formal de los compromisos irrenunciables de la clínica en materia de SST, firmada por Gerencia. Pendiente incorporar mención explícita a Ley Karin y perspectiva de género.",
+        r: "Declaración formal de los compromisos irrenunciables de la clínica en materia de SST. Política institucional vigente desde enero de 2026.",
         b: "ISO 45001:2018 (5.2) / D.S. N°44 Art. 21" },
       { c: "OB-SST-01", t: "Tablero de Objetivos e Indicadores de SST", e: "Completado",
-        r: "Objetivos SMART con fórmula de cálculo, indicador, frecuencia y responsable. Pendiente actualizar con la línea base real 2025 (accidentabilidad 1,4%, TRIR 2,78).",
+        r: "Objetivos SMART con fórmula de cálculo, indicador, frecuencia y responsable. La línea base 2025 (accidentabilidad 1,4 %; TRIR 2,78) queda documentada en CT-SST-01.",
         b: "ISO 45001:2018 (6.2) / D.S. N°44 Art. 73" },
       { c: "CT-SST-01", t: "Análisis de Contexto de la Organización", e: "Completado",
         r: "FODA/PESTEL construido con datos reales de la Memoria Anual 2025: perfil institucional, indicadores oficiales de seguridad, dotación y alcance propuesto del SGSST.",
@@ -94,15 +94,15 @@ const NIVELES = [
       { c: "DO-SST-04", t: "Plan de Difusión e Implementación del SGSST", e: "Completado",
         r: "6 fases para pasar de documentación a práctica real: sensibilización, capacitación en cascada, difusión, instalación de registros, verificación y auditoría piloto.", b: "ISO 45001 (5.1, 5.4, 7.3)" },
       { c: "PT-075", t: "Plan de Emergencia y Evacuación Providencia", e: "Completado",
-        r: "Plan institucional de 32 páginas, vigente hasta 2029, con planimetría y protocolos por tipo de emergencia — solo cubre la sede Providencia.", b: "ISO 45001 (8.2) / Exigencia SEREMI" },
+        r: "Plan institucional de 32 páginas, vigente hasta 2029, con planimetría y protocolos por tipo de emergencia. Cubre la sede Providencia; el plan de la sede Maipú está en verificación (acción a 60 días en RG-SST-10).", b: "ISO 45001 (8.2) / D.S. N°44 Art. 19 / Exigencia SEREMI" },
       { c: "PT-MIN-01", t: "Vigilancia de Riesgos Psicosociales (CEAL-SM)", e: "Completado",
-        r: "Aplicación del cuestionario CEAL-SM en 5 dimensiones, con reevaluación según nivel de riesgo (1 a 3 años).", b: "Protocolo MINSAL/SUSESO" },
+        r: "Aplicación del cuestionario CEAL-SM/SUSESO (12 dimensiones) por centro de trabajo o unidad, con plan de acción para las dimensiones de riesgo medio o alto (RG-SST-35) y nueva evaluación cada 2 años.", b: "Protocolo MINSAL/SUSESO / D.S. N°44 Art. 67" },
       { c: "PT-MIN-02", t: "Vigilancia de Radiaciones Ionizantes", e: "Completado",
         r: "Clasificación de trabajadores (Categoría A/B), límites de dosis, dosimetría personal y rol del Oficial de Protección Radiológica.", b: "D.S. N°3 y N°133 MINSAL" },
       { c: "PT-MIN-03", t: "Manejo de Citostáticos y Agentes Biológicos (REAS)", e: "Completado",
         r: "EPP y controles para preparación/administración de citostáticos, gestión de derrames y disposición de REAS.", b: "D.S. N°6 (2009) MINSAL" },
       { c: "PT-MIN-04", t: "TMERT y Manejo Manual de Carga (MMC)", e: "Completado",
-        r: "Límites legales de carga (25kg H / 20kg M), metodología de evaluación y controles para movilización de pacientes.", b: "Ley N°20.949 / Guía Técnica MINSAL" },
+        r: "Límites legales de carga (25 kg como regla general; 20 kg para mujeres y menores de 18 años), metodología de evaluación y controles para movilización de pacientes.", b: "Código del Trabajo Art. 211-H a 211-J (Ley N°20.949) / D.S. N°63 (2005) / Guía Técnica MINSAL" },
     ],
   },
   {
@@ -112,13 +112,13 @@ const NIVELES = [
     color: "#009DDD",
     docs: [
       { c: "RG-SST-04", t: "Registro de Entrega del Reglamento Interno de Orden, Higiene y Seguridad (RIOHS)", e: "Completado", r: "Evidencia de que cada trabajador recibió una copia física o digital del RIOHS (DO-SST-01) al momento de su ingreso, con firma de recepción.", b: "Artículos 153 al 157 Código del Trabajo / D.S. N°44" },
-      { c: "RG-SST-01", t: "Matriz MIPER", e: "Completado", r: "Archivo real y en uso activo, con más de 1.000 tareas/procesos catalogados — el activo más maduro del sistema.", b: "Evidencia de aplicación Guía ISP V.3" },
+      { c: "RG-SST-01", t: "Matriz MIPER", e: "Completado", r: "Matriz institucional en uso activo: 17.564 registros evaluados con VEP (PR-SST-01); 70 críticos (6 intolerables y 64 importantes), el 81 % en Servicios Generales, y 400 psicosociales en nivel alto.", b: "D.S. N°44 Art. 7 / Guía ISP V.3" },
       { c: "RG-SST-02", t: "Análisis y Permiso de Trabajo Seguro (APTS)", e: "Completado", r: "Plantilla para autorizar tareas de alto riesgo en terreno, con verificación LOTO y factores humanos/género.", b: "Control operacional" },
       { c: "RG-SST-03", t: "Asistencia a Capacitaciones e Inducciones", e: "Completado", r: "Registro de asistencia con campo de sexo para desagregación estadística.", b: "Evidencia legal IRL" },
       { c: "RG-SST-05", t: "Entrega y Reposición de EPP", e: "Completado", r: "Registro de entrega inicial de EPP, cita Art. 53 D.S. 594.", b: "D.S. N°594 Art. 53" },
       { c: "RG-SST-06", t: "Cuadro Estadístico de Accidentabilidad Mensual", e: "Completado", r: "Seguimiento mensual de indicadores de siniestralidad, con desagregación por sexo.", b: "D.S. N°44 Art. 73" },
       { c: "RG-SST-07", t: "Lista Maestra de Control de Documentos", e: "Completado", r: "El documento maestro de control que rige la numeración y estado de todo el SGSST — este mismo dashboard se construye a partir de él.", b: "Control documental" },
-      { c: "RG-SST-08", t: "Matriz de Requisitos Legales", e: "Completado", r: "Consolida toda la normativa aplicable con evidencia de cumplimiento y estado (Cumple/Brecha).", b: "ISO 45001 (6.1.3)" },
+      { c: "RG-SST-08", t: "Matriz de Requisitos Legales", e: "Completado", r: "16 normas aplicables evaluadas: 2 cumplen con evidencia vigente, 3 con brecha y 11 sin evidencia verificada. En el D.S. N°44, 5 de 8 exigencias clave tienen brecha; cada caso se gestiona en RG-SST-10.", b: "ISO 45001 (6.1.3, 9.1.2)" },
       { c: "RG-SST-09", t: "Pautas y Evaluaciones de Verificación de Comprensión", e: "Completado", r: "Reformateado en dos partes: 09-A (cuestionario base) y 09-B (planilla de seguimiento acumulativo).", b: "D.S. N°44 Art. 21" },
       { c: "RG-SST-10", t: "Matriz de No Conformidades y Acciones Correctivas", e: "Completado", r: "Registro central donde convergen los hallazgos de auditorías, inspecciones e investigaciones.", b: "ISO 45001 (10.2)" },
       { c: "RG-SST-11", t: "Acta de Elección y Constitución del CPHS", e: "Completado", r: "Formaliza la votación y constitución del Comité Paritario, con registro ante la DT.", b: "D.S. N°44 Art. 23-36" },
@@ -147,7 +147,7 @@ const NIVELES = [
       { c: "RG-SST-34", t: "Informe de Resultados CEAL-SM", e: "Completado", r: "Resultados por dimensión y área, sin identificar individualmente a los respondientes.", b: "Protocolo MINSAL/SUSESO" },
       { c: "RG-SST-35", t: "Plan de Acción de Riesgos Psicosociales", e: "Completado", r: "Medidas de acción por área para los hallazgos de riesgo alto/medio de RG-SST-34.", b: "PR-SST-12" },
       { c: "RG-SST-36", t: "Control, Entrega y Recepción de Dosímetros", e: "Completado", r: "Trazabilidad de entrega, período de uso y lectura de dosímetros por trabajador expuesto.", b: "D.S. N°3 MINSAL" },
-      { c: "RG-SST-37", t: "Historial Dosimétrico Individual", e: "Completado", r: "Consolidado mensual y anual de dosis por trabajador, comparado con el límite legal (20 mSv/año).", b: "D.S. N°3 MINSAL" },
+      { c: "RG-SST-37", t: "Historial Dosimétrico Individual", e: "Completado", r: "Consolidado mensual y anual de dosis por trabajador, comparado con el límite legal de 50 mSv/año (D.S. N°3, Art. 12) y la meta interna de 20 mSv/año.", b: "D.S. N°3 MINSAL" },
       { c: "RG-SST-38", t: "Integridad de EPP Plomados", e: "Completado", r: "Prueba radioscópica anual de delantales y protectores plomados usados en radiología.", b: "D.S. N°3 MINSAL" },
       { c: "RG-SST-39", t: "Conformación y Capacitación Brigada de Emergencia", e: "Completado", r: "Nómina de brigadistas por rol y su historial de capacitación/recertificación.", b: "D.S. N°594 Título III" },
       { c: "RG-SST-40", t: "Inspección Periódica y Reposición de EPP", e: "Completado", r: "Seguimiento del estado del EPP en uso, complementa a la entrega inicial (RG-SST-05).", b: "D.S. N°594 Art. 53" },
@@ -174,53 +174,75 @@ const INDICADORES = [
   { nombre: "Días Perdidos Prom.", meta: 15, real: 11, unidad: "días", mejorEsMenor: true },
 ];
 
+// Resultados del diagnóstico del Informe Final del proyecto (MIPER, matriz legal y siniestralidad).
+const DIAGNOSTICO = [
+  {
+    titulo: "MIPER institucional", codigo: "RG-SST-01", cifra: "70", sub: "registros críticos de 17.564",
+    puntos: ["6 intolerables (VEP 16): caídas de altura en Servicios Generales", "64 importantes (VEP 8)", "81 % de los críticos en Servicios Generales", "400 registros psicosociales en nivel alto (CEAL-SM)"],
+  },
+  {
+    titulo: "Matriz legal", codigo: "RG-SST-08", cifra: "2/16", sub: "normas cumplen con evidencia vigente",
+    puntos: ["3 normas con brecha: D.S. N°44, D.S. N°594 y PREXOR", "11 normas sin evidencia verificada (no implica incumplimiento)", "D.S. N°44: 5 de 8 exigencias con brecha (Art. 7; 15-16; 19; 22; 73-74)", "Cada caso tiene acción con plazo en RG-SST-10"],
+  },
+  {
+    titulo: "Siniestralidad (D.S. N°67)", codigo: "RG-SST-18", cifra: "15", sub: "tasa de siniestralidad total estimada",
+    puntos: ["Tramo 0 a 32: cotización adicional de 0 %", "Frecuencia estimada 6,1 y gravedad 67,3 (por millón de horas)", "Estimación con supuestos declarados; el cálculo oficial lo realiza el DPR", "Metas 2025 cumplidas: accidentabilidad 1,4 (meta 1,5)"],
+  },
+];
+
 const INDICADORES_TENDENCIA = [
   { nombre: "TRIR", y2024: 0.96, y2025: 2.78, mejorEsMenor: true },
   { nombre: "DART", y2024: 3.27, y2025: 1.22, mejorEsMenor: true },
 ];
 
-const FASES = [
+// El porcentaje y el estado de cada fase se calculan a partir de sus pasos (ver FASES más abajo).
+const FASES_BASE = [
   {
-    n: 1, nombre: "Cierre de Contenido", estado: "Completado", pct: 100,
-    responsable: "Depto. Prevención de Riesgos + Consultor SGSST", duracion: "6 semanas",
+    n: 1, nombre: "Cierre de Contenido",
+    responsable: "Depto. Prevención de Riesgos (práctica profesional)", duracion: "6 semanas",
     pasos: [
-      { t: "Diagnóstico riguroso de la carpeta SG-SST-CLINICA INDISA en Drive", e: "Completado" },
-      { t: "Desarrollo de los 37 registros correlativos de Nivel 4", e: "Completado" },
+      { t: "Diagnóstico de la carpeta SG-SST-CLINICA INDISA en Drive", e: "Completado" },
+      { t: "Desarrollo de los registros correlativos de Nivel 4", e: "Completado" },
       { t: "Realineación de numeración según RG-SST-07 oficial", e: "Completado" },
-      { t: "Desarrollo de las 4 brechas estructurales sin dependencias (PR-SST-16, RG-SST-51, RG-SST-52, DO-SST-04)", e: "Completado" },
+      { t: "Desarrollo de PR-SST-16 (Ley Karin), RG-SST-51, RG-SST-52 y DO-SST-04", e: "Completado" },
       { t: "Análisis de Contexto (CT-SST-01) con datos reales de la Memoria Anual 2025", e: "Completado" },
       { t: "Desarrollo de los 4 protocolos PT-MIN", e: "Completado" },
     ],
   },
   {
-    n: 2, nombre: "Brechas Estructurales", estado: "En curso", pct: 50,
-    responsable: "Depto. Prevención de Riesgos / Gerencia de Personas", duracion: "2-3 semanas",
+    n: 2, nombre: "Acciones del Diagnóstico",
+    responsable: "Depto. Prevención de Riesgos / Gerencia de Personas", duracion: "30-60 días",
     pasos: [
-      { t: "Matriz de Roles y Responsabilidades SST — a la espera del organigrama", e: "Pendiente" },
-      { t: "Plan de Emergencia Maipú", e: "Descartado" },
-      { t: "Actualizar OB-SST-01 con línea base real 2025", e: "Pendiente" },
+      { t: "OB-SST-01 se mantiene; la línea base 2025 queda documentada en CT-SST-01 (decisión de la Jefatura del DPR)", e: "Completado" },
+      { t: "Validar la evidencia de las 11 normas sin evidencia verificada en RG-SST-08 (30 días)", e: "Pendiente" },
+      { t: "Verificar o elaborar el Plan de Emergencia de la sede Maipú (D.S. N°44 Art. 19, 60 días)", e: "Pendiente" },
+      { t: "Evaluación higiénica cuantitativa de ruido (PREXOR) y aerosoles (D.S. N°594)", e: "Pendiente" },
+      { t: "Cálculo oficial de las tasas del Art. 73, desagregadas por sexo (Art. 74)", e: "Pendiente" },
+      { t: "Matriz consolidada de Roles y Responsabilidades SST, a la espera del organigrama institucional", e: "Pendiente" },
     ],
   },
   {
-    n: 3, nombre: "Validación de Coherencia", estado: "Pendiente", pct: 0,
+    n: 3, nombre: "Validación de Coherencia",
     responsable: "Depto. Prevención de Riesgos", duracion: "1 semana",
     pasos: [
-      { t: "Verificar que cada PR-SST cite el código RG-SST correcto tras el renombrado", e: "Pendiente" },
-      { t: "Revisión cruzada de MN-SST-01 con los documentos nuevos (CT-SST-01, RG-SST-51, PR-SST-16)", e: "Pendiente" },
-      { t: "Verificación de formato: firmas, fechas y versión reemplazadas por datos reales", e: "Pendiente" },
+      { t: "Verificar que cada PR-SST cite el código RG-SST correcto tras el renombrado", e: "Completado" },
+      { t: "Revisión cruzada de MN-SST-01 con los documentos nuevos (CT-SST-01, RG-SST-51, PR-SST-16)", e: "Completado" },
+      { t: "Verificación de formato: firmas, fechas y versión reemplazadas por datos reales", e: "Completado" },
     ],
   },
   {
-    n: 4, nombre: "Aprobación Gerencial", estado: "Pendiente", pct: 0,
+    n: 4, nombre: "Aprobación Gerencial",
     responsable: "Gerencia General / Dirección Médica", duracion: "2 semanas",
     pasos: [
+      { t: "Participación del Comité Paritario en el sistema de gestión (D.S. N°44 Art. 22)", e: "Pendiente" },
       { t: "Presentación del sistema completo a Gerencia General y Dirección Médica", e: "Pendiente" },
+      { t: "Aprobación del programa de trabajo preventivo por el representante legal (D.S. N°44 Art. 8)", e: "Pendiente" },
       { t: "Corrección de firma de PO-SST-01 (co-firma de la máxima autoridad)", e: "Pendiente" },
       { t: "Aprobación formal de recursos para implementación", e: "Pendiente" },
     ],
   },
   {
-    n: 5, nombre: "Implementación en Terreno", estado: "Pendiente", pct: 0,
+    n: 5, nombre: "Implementación en Terreno",
     responsable: "Depto. Prevención de Riesgos + Jefaturas de Área", duracion: "12 semanas",
     pasos: [
       { t: "Sensibilización gerencial (DO-SST-04, Fase 1)", e: "Pendiente" },
@@ -230,7 +252,7 @@ const FASES = [
     ],
   },
   {
-    n: 6, nombre: "Primer Ciclo de Auditoría", estado: "Pendiente", pct: 0,
+    n: 6, nombre: "Primer Ciclo de Auditoría",
     responsable: "Depto. Prevención de Riesgos + Auditor Interno", duracion: "8 semanas",
     pasos: [
       { t: "Ejecutar el primer Programa Anual de Auditoría (RG-SST-29) según RG-SST-52", e: "Pendiente" },
@@ -239,7 +261,7 @@ const FASES = [
     ],
   },
   {
-    n: 7, nombre: "Certificación ISO 45001", estado: "Pendiente", pct: 0,
+    n: 7, nombre: "Certificación ISO 45001",
     responsable: "Gerencia General + Organismo Certificador", duracion: "16-24 semanas",
     pasos: [
       { t: "Auditoría de brecha (gap analysis) pre-certificación", e: "Pendiente" },
@@ -248,6 +270,13 @@ const FASES = [
     ],
   },
 ];
+
+const FASES = FASES_BASE.map((f) => {
+  const cerrados = f.pasos.filter((p) => p.e === "Completado" || p.e === "Descartado").length;
+  const pct = Math.round((cerrados / f.pasos.length) * 100);
+  const estado = pct === 100 ? "Completado" : pct > 0 ? "En curso" : "Pendiente";
+  return { ...f, pct, estado };
+});
 
 const CAPITULOS = [
   { n: 4, nombre: "Contexto de la Organización" },
@@ -264,7 +293,7 @@ const CLAUSULAS = [
   { clausula: "4.2", cap: 4, titulo: "Partes interesadas y sus requisitos", docs: ["RG-SST-46", "CT-SST-01"] },
   { clausula: "5.1", cap: 5, titulo: "Liderazgo y compromiso", docs: ["MN-SST-01", "DO-SST-04"] },
   { clausula: "5.2", cap: 5, titulo: "Política de SST", docs: ["PO-SST-01"] },
-  { clausula: "5.3", cap: 5, titulo: "Roles, responsabilidades y autoridades", docs: [], brecha: "A la espera del organigrama institucional" },
+  { clausula: "5.3", cap: 5, titulo: "Roles, responsabilidades y autoridades", docs: ["MN-SST-01", "DO-SST-04"], nota: "Cobertura parcial: falta la matriz consolidada de roles, a la espera del organigrama institucional" },
   { clausula: "5.4", cap: 5, titulo: "Consulta y participación de los trabajadores", docs: ["PR-SST-03", "RG-SST-45", "RG-SST-11", "RG-SST-12", "RG-SST-13"] },
   { clausula: "6.1.1", cap: 6, titulo: "Riesgos y oportunidades del sistema", docs: ["RG-SST-51"] },
   { clausula: "6.1.2", cap: 6, titulo: "Identificación de peligros y evaluación de riesgos", docs: ["PR-SST-01", "RG-SST-01"] },
@@ -308,11 +337,11 @@ const DS44_ARTICULOS = [
   { art: "Art. 20", tit: 2, titulo: "Coordinación entre entidades que comparten lugar de trabajo", docs: ["PR-SST-06", "RG-SST-24"], iso: "8.1.4" },
   { art: "Art. 22", tit: 3, titulo: "Elementos del Sistema de Gestión de SST", docs: ["MN-SST-01"], iso: "4-10 (marco completo)" },
   { art: "Art. 23-49", tit: 3, titulo: "Constitución y funcionamiento del Comité Paritario (CPHS)", docs: ["PR-SST-03", "RG-SST-11", "RG-SST-12", "RG-SST-13"], iso: "5.4 (sin equivalencia mecánica)" },
-  { art: "Art. 50-55", tit: 3, titulo: "Departamento de Prevención de Riesgos", docs: [], brecha: "A la espera del organigrama institucional (misma brecha que cláusula 5.3 ISO)", iso: "5.3 (sin equivalencia mecánica)" },
+  { art: "Art. 50-55", tit: 3, titulo: "Departamento de Prevención de Riesgos", docs: ["MN-SST-01", "DO-SST-04"], nota: "Cobertura parcial: el DPR está constituido; falta la matriz consolidada de funciones (organigrama)", iso: "5.3 (sin equivalencia mecánica)" },
   { art: "Art. 56-61", tit: 3, titulo: "Reglamento Interno de Higiene y Seguridad", docs: ["DO-SST-01"], iso: "Sin equivalencia directa" },
   { art: "Art. 58 letra j)", tit: 3, titulo: "Protocolo de prevención del acoso sexual, laboral y violencia (Ley Karin)", docs: ["PR-SST-16", "RG-SST-44"], iso: "Sin equivalencia directa" },
   { art: "Art. 62-63", tit: 3, titulo: "Mapas de riesgos", docs: ["DO-SST-03"], iso: "Sin equivalencia directa" },
-  { art: "Art. 64-66", tit: 4, titulo: "Sistema simplificado para entidades de hasta 25 trabajadores", docs: [], brecha: "No aplica — Clínica Indisa excede el umbral de tamaño (régimen general aplica)", iso: "N/A" },
+  { art: "Art. 64-66", tit: 4, titulo: "Sistema simplificado para entidades de hasta 25 trabajadores", docs: [], noAplica: true, brecha: "No aplica — Clínica Indisa excede el umbral de tamaño (régimen general aplica)", iso: "N/A" },
   { art: "Art. 67", tit: 5, titulo: "Vigilancia del ambiente y la salud de los trabajadores", docs: ["PR-SST-12", "PT-MIN-01", "PT-MIN-02", "PT-MIN-03", "PT-MIN-04"], iso: "9.1.1" },
   { art: "Art. 71", tit: 5, titulo: "Investigación de las causas de siniestros laborales", docs: ["PR-SST-05", "RG-SST-17"], iso: "10.2" },
   { art: "Art. 72-73", tit: 5, titulo: "Registro documental e indicadores de gestión", docs: ["RG-SST-06", "RG-SST-18", "PR-SST-07"], iso: "7.5 / 9.1.1" },
@@ -321,16 +350,18 @@ const DS44_ARTICULOS = [
 ];
 
 const DS44_SIN_EQUIVALENCIA = DS44_ARTICULOS.filter((a) => (a.iso || "").includes("Sin equivalencia"));
+// Los bloques que no aplican a la clínica (Título 4) se muestran, pero no cuentan en el índice.
+const DS44_APLICABLES = DS44_ARTICULOS.filter((a) => !a.noAplica);
+const DS44_CUBIERTOS = DS44_APLICABLES.filter((a) => a.docs.length > 0);
 
 const HITOS = [
-  { fecha: "Hito 1", titulo: "Diagnóstico inicial", detalle: "Revisión rigurosa de la carpeta en Drive; hallazgo crítico: PT-MIN declarados \"Completado\" en la Lista Maestra pero ausentes como archivos reales." },
-  { fecha: "Hito 2", titulo: "Desarrollo acelerado de Nivel 4", detalle: "37 registros desarrollados por exigibilidad legal: requisitos legales, emergencias, investigación de accidentes, EPP, contratistas, capacitación, auditoría." },
-  { fecha: "Hito 3", titulo: "Hallazgo de desalineación", detalle: "El usuario detecta que la numeración usada no coincidía con los títulos oficiales ya predefinidos en RG-SST-07. Se construye tabla de mapeo de realineación." },
-  { fecha: "Hito 4", titulo: "Cierre de brechas estructurales", detalle: "Desarrollo de PR-SST-16 (Ley Karin), RG-SST-51 (riesgos estratégicos), RG-SST-52 (auditoría trienal) y DO-SST-04 (plan de difusión)." },
-  { fecha: "Hito 5", titulo: "Contexto con datos reales", detalle: "Se incorpora la Memoria Anual 2025 de Clínica Indisa: FODA, PESTEL e indicadores oficiales de seguridad laboral (CT-SST-01)." },
-  { fecha: "Hito 6", titulo: "Protocolos PT-MIN", detalle: "Desarrollo de los 4 protocolos de vigilancia MINSAL: Psicosocial, Radiaciones, Citostáticos y TMERT — cierre del último contenido genuinamente pendiente." },
-  { fecha: "Hito 7", titulo: "Sistema 100% completo", detalle: "81 de 81 documentos de la Lista Maestra confirmados como Completado, incluyendo RG-SST-04." },
-  { fecha: "Hito 8", titulo: "Dashboard interactivo", detalle: "Visualización dinámica del SGSST completo, con identidad visual de Clínica Indisa." },
+  { fecha: "11-05 a 04-09-2026", titulo: "Práctica profesional en el DPR", detalle: "Redacción de la arquitectura documental del SGSST sobre la documentación y los datos reales de la clínica, revisada por la jefatura del Departamento de Prevención de Riesgos." },
+  { fecha: "Etapa 1 · Semanas 1-4", titulo: "Elección y diagnóstico", detalle: "Contraste del PT-346 con el marco vigente: citaba el D.S. N°40, derogado por el D.S. N°44, y no incorporaba la Ley N°21.643 (Ley Karin). Análisis de la MIPER institucional y de la matriz legal." },
+  { fecha: "Etapa 2 · Semanas 5-9", titulo: "Niveles 1 y 2", detalle: "Manual MN-SST-01, Análisis de Contexto CT-SST-01 con datos de la Memoria Anual 2025 y objetivos del sistema." },
+  { fecha: "Etapa 3 · Semanas 10-13", titulo: "Procedimientos y protocolos", detalle: "Procedimientos prioritarios PR-SST-15 (LOTO) y PR-SST-16 (Ley Karin) y los 4 protocolos PT-MIN, corregidos al marco normativo vigente." },
+  { fecha: "Etapa 4 · Semanas 14-15", titulo: "Hoja de ruta y tasas", detalle: "Plan de difusión e implementación DO-SST-04, matriz legal RG-SST-08, priorización de la MIPER y estimación de tasas (D.S. N°44 Art. 73 y D.S. N°67)." },
+  { fecha: "Etapa 5 · Semanas 16-18", titulo: "Validación", detalle: "Validación con la jefatura del DPR y el docente. Lista Maestra RG-SST-07 con 81 de 81 documentos completados." },
+  { fecha: "Herramienta de seguimiento", titulo: "Dashboard interactivo", detalle: "Visualización del SGSST completo, con identidad visual de Clínica Indisa." },
 ];
 
 /* ---------------------------------------------------------------
@@ -405,11 +436,11 @@ export default function SGSSTDashboard() {
   function exportDS44CSV() {
     const q = ds44Query.trim().toLowerCase();
     let rows = DS44_ARTICULOS;
-    if (ds44SoloBrechas) rows = rows.filter((a) => a.docs.length === 0);
+    if (ds44SoloBrechas) rows = rows.filter((a) => (a.docs.length === 0 && !a.noAplica) || a.nota);
     if (ds44SinIso) rows = rows.filter((a) => (a.iso || "").includes("Sin equivalencia"));
     if (q) rows = rows.filter((a) => a.art.toLowerCase().includes(q) || a.titulo.toLowerCase().includes(q) || a.docs.some((code) => code.toLowerCase().includes(q)));
     const header = "Articulo,Titulo,Equivalencia ISO,Documentos,Estado\n";
-    const body = rows.map((a) => `"${a.art}","${a.titulo.replace(/"/g, '""')}","${(a.iso || "").replace(/"/g, '""')}","${a.docs.join("; ")}","${a.docs.length > 0 ? "Cubierto" : "Brecha"}"`).join("\n");
+    const body = rows.map((a) => `"${a.art}","${a.titulo.replace(/"/g, '""')}","${(a.iso || "").replace(/"/g, '""')}","${a.docs.join("; ")}","${a.docs.length > 0 ? (a.nota ? "Cobertura parcial" : "Cubierto") : a.noAplica ? "No aplica" : "Brecha"}"`).join("\n");
     const blob = new Blob([header + body], { type: "text/csv;charset=utf-8;" });
     const url = URL.createObjectURL(blob);
     const link = document.createElement("a");
@@ -564,7 +595,7 @@ export default function SGSSTDashboard() {
                 Clínica Indisa
               </h1>
               <p className="text-sm mt-1" style={{ color: "#AFD3F5" }}>
-                ISO 45001:2018 · D.S. N°44 · Providencia &amp; Maipú
+                D.S. N°44 · ISO 45001:2018 · Providencia y Maipú
               </p>
             </div>
           </div>
@@ -581,13 +612,13 @@ export default function SGSSTDashboard() {
 
       {/* TAB NAV */}
       <div className="border-b sticky top-0 z-30 print:hidden" style={{ borderColor: "#DCE3DF", background: "#F5F7F5" }}>
-        <div className="max-w-7xl mx-auto px-8 flex items-center justify-between">
-        <div className="flex gap-1">
+        <div className="max-w-7xl mx-auto px-4 md:px-8 flex items-center justify-between gap-2">
+        <div className="flex gap-1 overflow-x-auto min-w-0">
           {[
             { id: "resumen", label: "Resumen", icon: LayoutGrid },
             { id: "documentos", label: "Documentos", icon: Table2 },
-            { id: "cumplimiento", label: "Cumplimiento ISO 45001", icon: ListChecks },
-            { id: "ds44", label: "Cumplimiento D.S. N°44", icon: BookOpen },
+            { id: "cumplimiento", label: "Cobertura ISO 45001", icon: ListChecks },
+            { id: "ds44", label: "Cobertura D.S. N°44", icon: BookOpen },
             { id: "roadmap", label: "Hoja de Ruta", icon: Milestone },
           ].map((t) => {
             const Icon = t.icon;
@@ -596,7 +627,7 @@ export default function SGSSTDashboard() {
               <button
                 key={t.id}
                 onClick={() => setTab(t.id)}
-                className="flex items-center gap-1.5 px-4 py-3 text-sm font-medium border-b-2 transition-colors"
+                className="flex items-center gap-1.5 px-4 py-3 text-sm font-medium border-b-2 transition-colors whitespace-nowrap shrink-0"
                 style={{
                   borderColor: active ? "#009DDD" : "transparent",
                   color: active ? "#0E64C4" : "#5B726C",
@@ -609,7 +640,7 @@ export default function SGSSTDashboard() {
         </div>
           <button
             onClick={() => window.print()}
-            className="flex items-center gap-1.5 px-3 py-1.5 text-xs font-medium rounded-md border transition-colors hover:bg-white"
+            className="flex items-center gap-1.5 px-3 py-1.5 text-xs font-medium rounded-md border transition-colors hover:bg-white shrink-0 whitespace-nowrap"
             style={{ borderColor: "#DCE3DF", color: "#3D5A80" }}
             title="Exportar resumen ejecutivo a PDF"
           >
@@ -647,6 +678,40 @@ export default function SGSSTDashboard() {
           </div>
         </section>
 
+        {/* DIAGNÓSTICO */}
+        <section>
+          <h2 className="font-mono text-xs tracking-widest uppercase mb-4" style={{ color: "#3D5A80" }}>
+            Diagnóstico del Sistema — Riesgos, Cumplimiento Legal y Siniestralidad
+          </h2>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+            {DIAGNOSTICO.map((d) => (
+              <button
+                key={d.titulo}
+                onClick={() => { const doc = DOCS_BY_CODE[d.codigo]; if (doc) { setSelected(doc); setTab("documentos"); } }}
+                className="text-left rounded-lg p-5 bg-white border hover:shadow-md transition-shadow"
+                style={{ borderColor: "#DCE3DF" }}
+              >
+                <div className="flex items-center justify-between mb-3">
+                  <span className="text-xs font-medium" style={{ color: "#5B726C" }}>{d.titulo}</span>
+                  <span className="font-mono text-10 px-1.5 py-0.5 rounded-md" style={{ background: "#EAF6FD", color: "#0E64C4" }}>{d.codigo}</span>
+                </div>
+                <div className="flex items-baseline gap-2 mb-3">
+                  <span className="font-display text-3xl" style={{ color: "#10262B" }}>{d.cifra}</span>
+                  <span className="text-xs" style={{ color: "#8A948F" }}>{d.sub}</span>
+                </div>
+                <ul className="space-y-1.5">
+                  {d.puntos.map((pt) => (
+                    <li key={pt} className="text-xs leading-relaxed flex gap-1.5" style={{ color: "#33413D" }}>
+                      <span style={{ color: "#009DDD" }}>•</span>
+                      <span>{pt}</span>
+                    </li>
+                  ))}
+                </ul>
+              </button>
+            ))}
+          </div>
+        </section>
+
         {/* TREND */}
         <section>
           <h2 className="font-mono text-xs tracking-widest uppercase mb-4" style={{ color: "#3D5A80" }}>
@@ -676,7 +741,7 @@ export default function SGSSTDashboard() {
             })}
           </div>
           <p className="text-xs mt-3" style={{ color: "#8A948F" }}>
-            El aumento del TRIR se explica por la mejora en el sistema de reporte de incidentes implementada en 2025 (mayor captura, no necesariamente mayor riesgo real) — ver CT-SST-01.
+            La institución atribuye el aumento del TRIR a un mejor registro de incidentes sin tiempo perdido; la baja del DART es coherente con esa explicación, pero exige profundizar las acciones preventivas — ver CT-SST-01.
           </p>
         </section>
 
@@ -819,15 +884,15 @@ export default function SGSSTDashboard() {
           </button>
 
           <button
-            onClick={() => { setTab("cumplimiento"); }}
+            onClick={() => { setFaseExpandida(2); setTab("roadmap"); }}
             className="text-left rounded-lg p-5 border flex items-start gap-3 hover:brightness-95 transition-all"
             style={{ background: "#FCEEE3", borderColor: "#F0D3B8" }}
           >
             <HelpCircle size={20} color="#B5541F" className="mt-0.5 shrink-0" />
             <div>
-              <div className="text-sm font-semibold mb-1" style={{ color: "#8A3E12" }}>Pendiente de gestión</div>
+              <div className="text-sm font-semibold mb-1" style={{ color: "#8A3E12" }}>Acciones del diagnóstico</div>
               <p className="text-sm" style={{ color: "#8A3E12" }}>
-                Matriz de Roles y Responsabilidades SST — a la espera del organigrama institucional actualizado. Ver cláusula 5.3 →
+                Validar la evidencia de 11 normas, plan de emergencia de Maipú, evaluación higiénica de ruido y aerosoles, tasas oficiales del Art. 73 y matriz consolidada de roles. Ver Hoja de Ruta, Fase 2 →
               </p>
             </div>
           </button>
@@ -839,9 +904,9 @@ export default function SGSSTDashboard() {
           >
             <Tag size={20} color="#0E64C4" className="mt-0.5 shrink-0" />
             <div>
-              <div className="text-sm font-semibold mb-1" style={{ color: "#0A4A87" }}>Decisión de alcance</div>
+              <div className="text-sm font-semibold mb-1" style={{ color: "#0A4A87" }}>Alcance del sistema</div>
               <p className="text-sm" style={{ color: "#0A4A87" }}>
-                Plan de Emergencia sede Maipú descartado — el SGSST se enfoca exclusivamente en la sede Providencia.
+                Matriz y filiales operativas, sedes Providencia y Maipú, y empresas contratistas. PT-075 cubre Providencia; el plan de Maipú está en verificación (RG-SST-10).
               </p>
             </div>
           </button>
@@ -1074,18 +1139,20 @@ export default function SGSSTDashboard() {
         {/* MATURITY INDEX */}
         <section>
           <h2 className="font-mono text-xs tracking-widest uppercase mb-4" style={{ color: "#3D5A80" }}>
-            Índice de Madurez del Sistema — ISO 45001:2018
+            Índice de Cobertura Documental — ISO 45001:2018
           </h2>
           <div className="rounded-lg bg-white border p-6 grid grid-cols-1 md:grid-cols-3 gap-6 items-center" style={{ borderColor: "#DCE3DF" }}>
             <div className="text-center md:border-r" style={{ borderColor: "#EEF1EF" }}>
               <div className="flex items-center justify-center gap-2 mb-1">
                 <Gauge size={18} color="#009DDD" />
-                <span className="font-mono text-xs uppercase tracking-wider" style={{ color: "#8A948F" }}>Madurez Global</span>
+                <span className="font-mono text-xs uppercase tracking-wider" style={{ color: "#8A948F" }}>Cobertura global</span>
               </div>
               <div className="font-display text-5xl" style={{ color: "#10262B" }}>
                 {Math.round((CLAUSULAS.filter((c) => c.docs.length > 0).length / CLAUSULAS.length) * 100)}%
               </div>
-              <div className="text-xs mt-1" style={{ color: "#1B6E52" }}>Nivel: Avanzado</div>
+              <div className="text-xs mt-1" style={{ color: CLAUSULAS.some((c) => c.nota) ? "#8A5A00" : "#1B6E52" }}>
+                {CLAUSULAS.filter((c) => c.nota).length > 0 ? `${CLAUSULAS.filter((c) => c.nota).length} con cobertura parcial` : "Cobertura completa"}
+              </div>
               <div className="text-xs mt-2" style={{ color: "#8A948F" }}>
                 {CLAUSULAS.filter((c) => c.docs.length > 0).length}/{CLAUSULAS.length} cláusulas con cobertura documental
               </div>
@@ -1107,7 +1174,7 @@ export default function SGSSTDashboard() {
             </div>
           </div>
           <p className="text-xs mt-3" style={{ color: "#8A948F" }}>
-            Único punto bajo de madurez: Capítulo 5 (Liderazgo), por la cláusula 5.3 — Matriz de Roles y Responsabilidades, a la espera del organigrama institucional.
+            Cobertura parcial en la cláusula 5.3: los roles y responsabilidades están definidos en MN-SST-01 y en DO-SST-04; la matriz consolidada de roles se completará con el organigrama institucional. La cobertura documental no equivale a cumplimiento verificado: este se evalúa en la matriz legal RG-SST-08 y en la auditoría interna (PR-SST-08).
           </p>
         </section>
 
@@ -1115,7 +1182,7 @@ export default function SGSSTDashboard() {
         <section>
           <div className="flex items-center justify-between mb-4 flex-wrap gap-2">
             <h2 className="font-mono text-xs tracking-widest uppercase" style={{ color: "#3D5A80" }}>
-              Matriz de Cumplimiento Detallada — por Capítulo
+              Matriz de Cobertura Documental — por Capítulo
             </h2>
             <div className="flex items-center gap-2 flex-wrap">
               <div className="flex items-center gap-1.5 px-3 py-1.5 rounded-full border" style={{ borderColor: "#DCE3DF" }}>
@@ -1132,7 +1199,7 @@ export default function SGSSTDashboard() {
                 className="text-xs px-3 py-1.5 rounded-full border flex items-center gap-1.5 transition-colors"
                 style={{ borderColor: soloBrechas ? "#B5541F" : "#DCE3DF", background: soloBrechas ? "#FCEEE3" : "#FFFFFF", color: soloBrechas ? "#8A3E12" : "#5B726C" }}
               >
-                <AlertTriangle size={12} /> Solo brechas
+                <AlertTriangle size={12} /> Brechas y parciales
               </button>
             </div>
           </div>
@@ -1140,7 +1207,7 @@ export default function SGSSTDashboard() {
             {CAPITULOS.map((cap) => {
               const q = cumplimientoQuery.trim().toLowerCase();
               let clausulasCap = CLAUSULAS.filter((c) => c.cap === cap.n);
-              if (soloBrechas) clausulasCap = clausulasCap.filter((c) => c.docs.length === 0);
+              if (soloBrechas) clausulasCap = clausulasCap.filter((c) => c.docs.length === 0 || c.nota);
               if (q) clausulasCap = clausulasCap.filter((c) => c.clausula.toLowerCase().includes(q) || c.titulo.toLowerCase().includes(q) || c.docs.some((code) => code.toLowerCase().includes(q)));
               if (clausulasCap.length === 0) return null;
               const cubiertas = clausulasCap.filter((c) => c.docs.length > 0).length;
@@ -1202,6 +1269,11 @@ export default function SGSSTDashboard() {
                                 <AlertTriangle size={12} /> {cl.brecha || "Sin cobertura documental"}
                               </span>
                             )}
+                            {cl.nota && (
+                              <span className="flex items-center gap-1.5 text-xs px-2 py-1 rounded-md" style={{ background: "#FFF4E0", color: "#8A5A00" }}>
+                                <AlertTriangle size={12} /> {cl.nota}
+                              </span>
+                            )}
                           </div>
                         </div>
                       );
@@ -1222,25 +1294,25 @@ export default function SGSSTDashboard() {
         {/* DS44 MATURITY INDEX */}
         <section>
           <h2 className="font-mono text-xs tracking-widest uppercase mb-4" style={{ color: "#3D5A80" }}>
-            Índice de Cumplimiento — Decreto Supremo N°44 (2024)
+            Índice de Cobertura Documental — Decreto Supremo N°44 (2024)
           </h2>
           <div className="rounded-lg bg-white border p-6 grid grid-cols-1 md:grid-cols-3 gap-6 items-center" style={{ borderColor: "#DCE3DF" }}>
             <div className="text-center md:border-r" style={{ borderColor: "#EEF1EF" }}>
               <div className="flex items-center justify-center gap-2 mb-1">
                 <Gauge size={18} color="#009DDD" />
-                <span className="font-mono text-xs uppercase tracking-wider" style={{ color: "#8A948F" }}>Cumplimiento D.S. N°44</span>
+                <span className="font-mono text-xs uppercase tracking-wider" style={{ color: "#8A948F" }}>Cobertura documental</span>
               </div>
               <div className="font-display text-5xl" style={{ color: "#10262B" }}>
-                {Math.round((DS44_ARTICULOS.filter((a) => a.docs.length > 0).length / DS44_ARTICULOS.length) * 100)}%
+                {Math.round((DS44_CUBIERTOS.length / DS44_APLICABLES.length) * 100)}%
               </div>
               <div className="text-xs mt-2" style={{ color: "#8A948F" }}>
-                {DS44_ARTICULOS.filter((a) => a.docs.length > 0).length}/{DS44_ARTICULOS.length} bloques normativos con cobertura documental
+                {DS44_CUBIERTOS.length}/{DS44_APLICABLES.length} bloques aplicables con cobertura documental · el Título 4 no aplica
               </div>
             </div>
             <div>
               <ResponsiveContainer width="100%" height={200}>
-                <RadarChart data={DS44_TITULOS.map((t) => {
-                  const arts = DS44_ARTICULOS.filter((a) => a.tit === t.n);
+                <RadarChart data={DS44_TITULOS.filter((t) => DS44_APLICABLES.some((a) => a.tit === t.n)).map((t) => {
+                  const arts = DS44_APLICABLES.filter((a) => a.tit === t.n);
                   const cub = arts.filter((a) => a.docs.length > 0).length;
                   return { titulo: `Tít. ${t.n}`, cobertura: Math.round((cub / arts.length) * 100) };
                 })}>
@@ -1253,9 +1325,26 @@ export default function SGSSTDashboard() {
               </ResponsiveContainer>
             </div>
             <div className="text-sm leading-relaxed" style={{ color: "#33413D" }}>
-              El D.S. N°44 (que reemplazó al D.S. N°40, derogado) establece el <strong>piso legal obligatorio</strong> en Chile para la gestión preventiva. Su Artículo 22 exige 5 elementos mínimos de un Sistema de Gestión de SST que se corresponden casi uno a uno con la estructura PDCA de ISO 45001:2018 — por lo que el diseño documental de este sistema cubre simultáneamente ambos marcos, incorporando además los 4 instrumentos exclusivamente chilenos que la ISO no exige: CPHS, Departamento de Prevención de Riesgos, Reglamento Interno y Mapas de Riesgos.
+              El D.S. N°44 (que reemplazó al D.S. N°40, derogado) establece el <strong>piso legal obligatorio</strong> en Chile para la gestión preventiva. Su Artículo 22 fija los 5 elementos mínimos de un Sistema de Gestión de SST, que se corresponden casi uno a uno con la estructura PDCA de ISO 45001:2018 — por lo que el diseño documental de este sistema cubre simultáneamente ambos marcos, incorporando además los 4 instrumentos exclusivamente chilenos que la ISO no exige: CPHS, Departamento de Prevención de Riesgos, Reglamento Interno y Mapas de Riesgos.
             </div>
           </div>
+        </section>
+
+        {/* COBERTURA vs CUMPLIMIENTO */}
+        <section>
+          <button
+            onClick={() => { const d = DOCS_BY_CODE["RG-SST-08"]; if (d) { setSelected(d); setTab("documentos"); } }}
+            className="w-full text-left rounded-lg p-5 border flex items-start gap-3 hover:brightness-95 transition-all"
+            style={{ background: "#FFF4E0", borderColor: "#F2D9A6" }}
+          >
+            <AlertTriangle size={20} color="#8A5A00" className="mt-0.5 shrink-0" />
+            <div>
+              <div className="text-sm font-semibold mb-1" style={{ color: "#6B4500" }}>Cobertura documental no es cumplimiento verificado</div>
+              <p className="text-sm" style={{ color: "#6B4500" }}>
+                Según la matriz legal RG-SST-08, 5 de las 8 exigencias clave del D.S. N°44 tienen brecha (Art. 7; 15-16; 19; 22; 73-74), entre ellas la aprobación del propio sistema de gestión (Art. 22). Cada brecha tiene una acción con responsable y plazo en RG-SST-10.
+              </p>
+            </div>
+          </button>
         </section>
 
         {/* VIGENCIA BANNER */}
@@ -1283,7 +1372,7 @@ export default function SGSSTDashboard() {
         <section>
           <div className="flex items-center justify-between mb-4 flex-wrap gap-2">
             <h2 className="font-mono text-xs tracking-widest uppercase" style={{ color: "#3D5A80" }}>
-              Matriz de Cumplimiento — por Título del Reglamento
+              Matriz de Cobertura Documental — por Título del Reglamento
             </h2>
             <div className="flex items-center gap-2 flex-wrap">
               <div className="flex items-center gap-1.5 px-3 py-1.5 rounded-full border" style={{ borderColor: "#DCE3DF" }}>
@@ -1300,7 +1389,7 @@ export default function SGSSTDashboard() {
                 className="text-xs px-3 py-1.5 rounded-full border flex items-center gap-1.5 transition-colors"
                 style={{ borderColor: ds44SoloBrechas ? "#B5541F" : "#DCE3DF", background: ds44SoloBrechas ? "#FCEEE3" : "#FFFFFF", color: ds44SoloBrechas ? "#8A3E12" : "#5B726C" }}
               >
-                <AlertTriangle size={12} /> Solo brechas
+                <AlertTriangle size={12} /> Brechas y parciales
               </button>
               <button
                 onClick={() => setDs44SinIso(!ds44SinIso)}
@@ -1323,12 +1412,13 @@ export default function SGSSTDashboard() {
             {DS44_TITULOS.map((titObj) => {
               const q = ds44Query.trim().toLowerCase();
               let arts = DS44_ARTICULOS.filter((a) => a.tit === titObj.n);
-              if (ds44SoloBrechas) arts = arts.filter((a) => a.docs.length === 0);
+              if (ds44SoloBrechas) arts = arts.filter((a) => (a.docs.length === 0 && !a.noAplica) || a.nota);
               if (ds44SinIso) arts = arts.filter((a) => (a.iso || "").includes("Sin equivalencia"));
               if (q) arts = arts.filter((a) => a.art.toLowerCase().includes(q) || a.titulo.toLowerCase().includes(q) || a.docs.some((code) => code.toLowerCase().includes(q)));
               if (arts.length === 0) return null;
-              const cubiertos = arts.filter((a) => a.docs.length > 0).length;
-              const pctTit = Math.round((cubiertos / arts.length) * 100);
+              const aplicables = arts.filter((a) => !a.noAplica);
+              const cubiertos = aplicables.filter((a) => a.docs.length > 0).length;
+              const pctTit = aplicables.length ? Math.round((cubiertos / aplicables.length) * 100) : 100;
               const colapsado = !!ds44Colapsados[titObj.n];
               return (
                 <div key={titObj.n} className="rounded-lg bg-white border overflow-hidden" style={{ borderColor: "#DCE3DF" }}>
@@ -1348,7 +1438,7 @@ export default function SGSSTDashboard() {
                       <div className="w-24 h-1.5 rounded-full hidden sm:block" style={{ background: "#EEF1EF" }}>
                         <div className="h-1.5 rounded-full" style={{ width: `${pctTit}%`, background: pctTit === 100 ? "#1B6E52" : "#009DDD" }} />
                       </div>
-                      <span className="font-mono text-xs" style={{ color: "#5B726C" }}>{cubiertos}/{arts.length}</span>
+                      <span className="font-mono text-xs" style={{ color: "#5B726C" }}>{aplicables.length ? `${cubiertos}/${aplicables.length}` : "No aplica"}</span>
                     </div>
                   </button>
                   {!colapsado && (
@@ -1363,7 +1453,7 @@ export default function SGSSTDashboard() {
                             <div className="flex items-center gap-3 sm:w-72 shrink-0 flex-wrap">
                               <span
                                 className="font-mono text-xs font-semibold px-2 py-1 rounded-md whitespace-nowrap"
-                                style={{ background: cubierto ? "#EAF6FD" : "#FCEEE3", color: cubierto ? "#0E64C4" : "#B5541F" }}
+                                style={{ background: cubierto ? "#EAF6FD" : a.noAplica ? "#F5F7F5" : "#FCEEE3", color: cubierto ? "#0E64C4" : a.noAplica ? "#5B726C" : "#B5541F" }}
                               >
                                 {a.art}
                               </span>
@@ -1373,7 +1463,7 @@ export default function SGSSTDashboard() {
                                   onClick={() => { setCumplimientoQuery(a.iso.split(/[\s/]/)[0]); setTab("cumplimiento"); }}
                                   className="text-10 font-mono px-1.5 py-0.5 rounded-full shrink-0 hover:brightness-95 transition-all"
                                   style={{ background: "#EAF6FD", color: "#0E64C4" }}
-                                  title="Ver esta cláusula en la pestaña Cumplimiento ISO 45001"
+                                  title="Ver esta cláusula en la pestaña Cobertura ISO 45001"
                                 >
                                   ISO {a.iso} <ChevronRight size={9} style={{ display: "inline" }} />
                                 </button>
@@ -1399,8 +1489,13 @@ export default function SGSSTDashboard() {
                                   );
                                 })
                               ) : (
-                                <span className="flex items-center gap-1.5 text-xs px-2 py-1 rounded-md" style={{ background: "#FCEEE3", color: "#8A3E12" }}>
+                                <span className="flex items-center gap-1.5 text-xs px-2 py-1 rounded-md" style={{ background: a.noAplica ? "#F5F7F5" : "#FCEEE3", color: a.noAplica ? "#5B726C" : "#8A3E12" }}>
                                   <AlertTriangle size={12} /> {a.brecha || "Sin cobertura documental"}
+                                </span>
+                              )}
+                              {a.nota && (
+                                <span className="flex items-center gap-1.5 text-xs px-2 py-1 rounded-md" style={{ background: "#FFF4E0", color: "#8A5A00" }}>
+                                  <AlertTriangle size={12} /> {a.nota}
                                 </span>
                               )}
                             </div>
@@ -1466,7 +1561,7 @@ export default function SGSSTDashboard() {
                 ))}
               </select>
               <div className="text-xs font-mono" style={{ color: "#8A948F" }}>
-                {FASES.reduce((acc, f) => acc + f.pasos.filter((p) => p.e === "Completado").length, 0)}/{FASES.reduce((acc, f) => acc + f.pasos.length, 0)} pasos completados · ~49-53 semanas
+                {FASES.reduce((acc, f) => acc + f.pasos.filter((p) => p.e === "Completado").length, 0)}/{FASES.reduce((acc, f) => acc + f.pasos.length, 0)} pasos completados
               </div>
             </div>
           </div>
